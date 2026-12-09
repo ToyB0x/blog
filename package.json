@@ -20,7 +20,7 @@
 		"@astrojs/mdx": "8.1.5",
 		"@astrojs/rss": "4.0.19",
 		"@astrojs/sitemap": "3.7.4",
-		"@astrojs/vercel": "11.0.21",
+		"@astrojs/vercel": "12.0.0",
 		"@vercel/analytics": "2.0.1",
 		"astro": "7.4.11",
 		"astro-expressive-code": "0.44.3",
